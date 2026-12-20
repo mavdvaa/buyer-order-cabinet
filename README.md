@@ -2,6 +2,8 @@
 
 Демо-кабинет показывает обработку учебной заявки №853933, подбор товаров и скачивание предоставленного учебного счёта DEMO-853933.
 
+Публичное демо: [buyer-order-cabinet-gl59.vercel.app](https://buyer-order-cabinet-gl59.vercel.app).
+
 ## Запуск локально
 
 Требуется Node.js 18 или новее и npm. Backend использует Express 5, который устанавливается из `package.json` и `package-lock.json`.
