@@ -11,9 +11,9 @@
 <body>
   <div class="app">
     <header class="topbar">
-      <a class="brand" href="/" aria-label="Учебный кабинет покупателя">
+      <a class="brand" href="/" aria-label="Кабинет покупателя">
         <span class="brand-icon" aria-hidden="true"><span></span><span></span><span></span></span>
-        <span>Учебный <span class="brand-light">кабинет</span></span>
+        <span>Кабинет <span class="brand-light">покупателя</span></span>
       </a>
       <div class="topbar-right">
         <span class="account-name">Покупатель</span>
@@ -76,14 +76,6 @@
           <p class="invoice-hint" id="invoice-note">Учебный документ. Не оплачивайте его.</p>
         </article>
 
-        <article class="buyer-card panel">
-          <div class="card-title-row"><div><p class="overline">Плательщик</p><h2 id="buyer-company">Загружаем реквизиты</h2></div><span class="company-mark" aria-hidden="true">М</span></div>
-          <dl class="details-list">
-            <div><dt>ИНН / КПП</dt><dd id="buyer-tax"></dd></div>
-            <div><dt>Адрес</dt><dd id="buyer-address"></dd></div>
-          </dl>
-          <a class="contact-link" id="buyer-email" href="#"><span aria-hidden="true">✉</span><span></span></a>
-        </article>
       </section>
 
       <section class="items-section" aria-labelledby="items-title">
@@ -123,6 +115,15 @@
         <span class="payment-badge"><span></span> Не оплачено</span>
       </section>
 
+      <article class="buyer-card panel">
+        <div class="card-title-row"><div><p class="overline">Плательщик</p><h2 id="buyer-company">Загружаем реквизиты</h2></div><span class="company-mark" aria-hidden="true">М</span></div>
+        <dl class="details-list">
+          <div><dt>ИНН / КПП</dt><dd id="buyer-tax"></dd></div>
+          <div><dt>Адрес</dt><dd id="buyer-address"></dd></div>
+        </dl>
+        <a class="contact-link" id="buyer-email" href="#"><span aria-hidden="true">✉</span><span></span></a>
+      </article>
+
       <section class="requisites panel" aria-label="Реквизиты поставщика">
         <div><p class="overline">Поставщик</p><h2 id="supplier-company"></h2><p id="supplier-tax"></p></div>
         <div class="requisites-bank"><p class="overline">Банковские реквизиты</p><p id="supplier-bank"></p><p id="supplier-account"></p></div>
@@ -130,7 +131,7 @@
       </section>
     </main>
 
-    <footer><span>Учебный кабинет <span class="footer-divider">·</span> Заявка №<span id="footer-order-number">—</span></span><span>Демо-данные для тестового задания</span></footer>
+    <footer><span>Кабинет покупателя <span class="footer-divider">·</span> Заявка №<span id="footer-order-number">—</span></span><span>Демо-данные для тестового задания</span></footer>
     <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
   </div>
   <script src="/app.js?v=2" defer></script>
